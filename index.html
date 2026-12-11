@@ -424,7 +424,7 @@
         <div class="book">
           <h3>ドバイで口座を持ちたい方へ</h3>
           <p>必要書類と口座の種類は、職業や資金の出所によって変わります。この結果をもとに、MDS Group の担当者とのオンライン面談（無料）でご質問いただけます。</p>
-          <button type="button" class="btn" id="openModal">無料のオンライン面談を予約する</button>
+          <a class="btn" href="https://ze-xa.io/zoom/schedule/id/100000562" target="_blank" rel="noopener">無料のオンライン面談を予約する</a>
         </div>
       </div>
     </div>
@@ -532,7 +532,7 @@
   <div class="wrap">
     <h2>ドバイで口座を持ちたい方へ</h2>
     <p class="lead">必要書類と口座の種類は、ご職業や資金の出所によって変わります。返金や中途解約の条件、必要書類などの詳細は、MDS Group の担当者との無料オンライン面談でご質問いただけます。</p>
-    <button type="button" class="btn big" id="openModal2">無料のオンライン面談を予約する</button>
+    <a class="btn big" href="https://ze-xa.io/zoom/schedule/id/100000562" target="_blank" rel="noopener">無料のオンライン面談を予約する</a>
     <p class="cta-sub">面談は無料です。予約の受付は当社（AISupports）が行います。</p>
   </div>
 </section>
@@ -676,8 +676,6 @@
     validate(); $('mName').focus();
   }
   function closeM(){ overlay.hidden=true; document.body.style.overflow=''; dismissed=true; }
-  $('openModal').addEventListener('click',openM);
-  $('openModal2').addEventListener('click',()=>{ dismissed=true; openM(); });
   $('closeModal').addEventListener('click',closeM);
   $('closeModal2').addEventListener('click',closeM);
   overlay.addEventListener('click',e=>{ if(e.target===overlay) closeM(); });
